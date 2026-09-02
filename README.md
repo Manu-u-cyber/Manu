@@ -11,7 +11,7 @@ I'm a [DevOps / Cloud] learner currently building hands-on skills with AWS and D
 - 🌱 Currently learning: AWS, Terraform, Docker, Kubernetes, Linux
 - 🏗️ Building hands-on projects after every module
 - 💼 Background: [working as  Senior Infrastruccture Analyst in AD and Azure  / Post Graduate Information Systems]
-- 📄 [View my Resume](YOUR_RESUME_LINK_HERE)
+- 📄 [View my Resume](https://drive.google.com/file/d/1RUe0fb_orIyKJRYgGkvOZVGXN-egdN0l/view?usp=drive_link)
 
 ---
 
