@@ -49,7 +49,7 @@ I'm a [DevOps / Cloud] learner currently building hands-on skills with AWS and D
 
 ## 📬 Connect With Me
 
-- 💼 LinkedIn: [linkedin.com/in/manu-e-m-753161186]
+- 💼 LinkedIn: [linkedin.com/in/manu-e-m-753161186](https://linkedin.com/in/manu-e-m-753161186) 
 - 📧 Email: manuem9@gmail.com
 
 ---
